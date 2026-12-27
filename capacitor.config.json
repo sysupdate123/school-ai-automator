@@ -1,0 +1,16 @@
+{
+  "appId": "com.schoolai.automator",
+  "appName": "SchoolAI Automator",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "backgroundColor": "#F8FAFC"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
